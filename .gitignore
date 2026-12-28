@@ -1,0 +1,17 @@
+# data, weights, checkpoints and run outputs never belong in Git
+/data/
+/outputs/
+*.pt
+*.safetensors
+*.npz
+*.npy
+*.parquet
+*.tar.gz
+slurm-*.out
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env

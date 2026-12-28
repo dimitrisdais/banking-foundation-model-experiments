@@ -1,0 +1,155 @@
+{
+ "at": "2026-12-26T15:57:20",
+ "draws": 48,
+ "rule": "Is training with dropout statistically the same under the faster settings? Same weights and batches, K dropout draws per setting.\nIf gradients are unbiased, |difference of mean gradients|^2 / (var_a/K + var_b/K) is about 1; the reference compared with itself (other draws) calibrates it.\nAlso compared: gradient variance (would reveal repeated or missing dropout masks). Pass: ratio <= 2 x max(1, reference ratio) and variance ratio 0.75-1.33.",
+ "results": [
+  {
+   "init": "pre",
+   "batch": 0,
+   "setting": "reference, other draws",
+   "mean_gradient_ratio": 0.856364585907285,
+   "variance_ratio": 0.9990834265305446,
+   "loss": 0.428058219452699,
+   "loss_reference": 0.42789678399761516,
+   "loss_se": 0.0002846088346515796,
+   "gradient_cosine": 0.9998973794990671,
+   "ok": true
+  },
+  {
+   "init": "pre",
+   "batch": 0,
+   "setting": "causal",
+   "mean_gradient_ratio": 0.6915030882925522,
+   "variance_ratio": 1.131990547408252,
+   "loss": 0.4277107299615939,
+   "loss_reference": 0.42789678399761516,
+   "loss_se": 0.0002642367980464639,
+   "gradient_cosine": 0.9999016754329919,
+   "ok": true
+  },
+  {
+   "init": "pre",
+   "batch": 0,
+   "setting": "causal compiled",
+   "mean_gradient_ratio": 0.6832573475448422,
+   "variance_ratio": 1.1556532051114767,
+   "loss": 0.4281800966709852,
+   "loss_reference": 0.42789678399761516,
+   "loss_se": 0.00028486685206101565,
+   "gradient_cosine": 0.9998801452599138,
+   "ok": true
+  },
+  {
+   "init": "pre",
+   "batch": 1,
+   "setting": "reference, other draws",
+   "mean_gradient_ratio": 1.5316015252887414,
+   "variance_ratio": 0.9766304295145062,
+   "loss": 0.33831398530552786,
+   "loss_reference": 0.3378904100197057,
+   "loss_se": 0.00027424649700847595,
+   "gradient_cosine": 0.9997765887105384,
+   "ok": true
+  },
+  {
+   "init": "pre",
+   "batch": 1,
+   "setting": "causal",
+   "mean_gradient_ratio": 0.6461770494024126,
+   "variance_ratio": 1.0120410726593232,
+   "loss": 0.33809149265289307,
+   "loss_reference": 0.3378904100197057,
+   "loss_se": 0.00027485995722012236,
+   "gradient_cosine": 0.9997462387482546,
+   "ok": true
+  },
+  {
+   "init": "pre",
+   "batch": 1,
+   "setting": "causal compiled",
+   "mean_gradient_ratio": 0.7312802813743514,
+   "variance_ratio": 0.9290346916410948,
+   "loss": 0.3383856726189454,
+   "loss_reference": 0.3378904100197057,
+   "loss_se": 0.0003250304832271735,
+   "gradient_cosine": 0.9997609962925236,
+   "ok": true
+  },
+  {
+   "init": "rand",
+   "batch": 0,
+   "setting": "reference, other draws",
+   "mean_gradient_ratio": 1.3401796100263614,
+   "variance_ratio": 0.969183897314901,
+   "loss": 0.544752161949873,
+   "loss_reference": 0.5462137721478939,
+   "loss_se": 0.003462791540572799,
+   "gradient_cosine": 0.9879898951812153,
+   "ok": true
+  },
+  {
+   "init": "rand",
+   "batch": 0,
+   "setting": "causal",
+   "mean_gradient_ratio": 1.0874333702643384,
+   "variance_ratio": 1.0172632842706943,
+   "loss": 0.548800390213728,
+   "loss_reference": 0.5462137721478939,
+   "loss_se": 0.0030335119511330213,
+   "gradient_cosine": 0.989297181697071,
+   "ok": true
+  },
+  {
+   "init": "rand",
+   "batch": 0,
+   "setting": "causal compiled",
+   "mean_gradient_ratio": 1.5151617802306907,
+   "variance_ratio": 1.003798467274747,
+   "loss": 0.5441883727908134,
+   "loss_reference": 0.5462137721478939,
+   "loss_se": 0.00346293523553778,
+   "gradient_cosine": 0.9872577787984447,
+   "ok": true
+  },
+  {
+   "init": "rand",
+   "batch": 1,
+   "setting": "reference, other draws",
+   "mean_gradient_ratio": 0.779852788510094,
+   "variance_ratio": 1.0198095024961604,
+   "loss": 0.3777220896445215,
+   "loss_reference": 0.3801112421788275,
+   "loss_se": 0.003441352146884471,
+   "gradient_cosine": 0.9793741054089533,
+   "ok": true
+  },
+  {
+   "init": "rand",
+   "batch": 1,
+   "setting": "causal",
+   "mean_gradient_ratio": 0.9439095469376659,
+   "variance_ratio": 0.9246342353120475,
+   "loss": 0.37675180022294325,
+   "loss_reference": 0.3801112421788275,
+   "loss_se": 0.0034970804679463514,
+   "gradient_cosine": 0.9762318890171157,
+   "ok": true
+  },
+  {
+   "init": "rand",
+   "batch": 1,
+   "setting": "causal compiled",
+   "mean_gradient_ratio": 1.540723332185628,
+   "variance_ratio": 1.017504536215396,
+   "loss": 0.38026583489651483,
+   "loss_reference": 0.3801112421788275,
+   "loss_se": 0.0032139519515428177,
+   "gradient_cosine": 0.9625483181673476,
+   "ok": true
+  }
+ ],
+ "passed": {
+  "causal": true,
+  "causal compiled": true
+ }
+}

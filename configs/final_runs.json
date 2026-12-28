@@ -1,0 +1,14 @@
+{
+ "about": "Settings of the 12 final fine-tuning runs, fixed on validation data (September 2022) before test scoring. Seed 0 uses the pretrained weights trx-oot-s42, seed 1 trx-oot-s43; random-start runs use the same architecture. Task A: next month's transaction count. Task B: any of four new products. B0.1: 10% of the training clients.",
+ "seeds": {"0": "trx-oot-s42", "1": "trx-oot-s43"},
+ "shared": {"batch_size": 64, "tokens": 2048, "head_lr": 0.001, "weight_decay": 0.01, "head_only_steps": 500, "validation_passes": 12, "patience": 4},
+ "schedule": {"A1": {"epochs": 4, "warmup": 1000}, "B1": {"epochs": 4, "warmup": 1000}, "B0.1": {"epochs": 10, "warmup": 200}},
+ "learning_rate": {
+  "pre_A1": 3e-4, "rand_A1": 3e-5,
+  "pre_B1": 3e-5, "rand_B1": 3e-5,
+  "pre_B0.1": 5.5e-5, "rand_B0.1": 6e-4
+ },
+ "lowest_rate_tested_was_best": ["rand_A1", "rand_B1"],
+ "speed": {"kernel": "causal", "micro_tokens": 49152, "compile": true},
+ "simulation": {"paths": 16, "event_cap": 400, "batch": 32}
+}

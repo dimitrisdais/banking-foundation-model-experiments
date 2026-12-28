@@ -1,0 +1,67 @@
+{
+ "at": "2026-12-26T15:56:54",
+ "device": "NVIDIA GB10",
+ "settings": {
+  "kernel": "causal",
+  "micro_tokens": 49152,
+  "compile": true,
+  "why": "1.81 h per full final run against 2.16 h",
+  "source": "reports/speed_bench.json"
+ },
+ "rule": "same tolerances as reports/speed_bench.json",
+ "passed": true,
+ "worst": {
+  "pre": {
+   "reference bf16 vs fp32": {
+    "states_rel": 0.0015916096745058894,
+    "states_worst_cosine": 0.9999570846557617,
+    "outputs_max_abs": 0.0005815252661705017,
+    "loss_rel": 0.0017610276802196934,
+    "grad_rel": 0.0030703272204846144,
+    "grad_cosine": 0.999995701073952
+   },
+   "compiled fp32 vs reference fp32": {
+    "states_rel": 2.1459641175169963e-07,
+    "states_worst_cosine": 0.9999997615814209,
+    "outputs_max_abs": 8.940696716308594e-08,
+    "loss_rel": 6.373817784277373e-08,
+    "grad_rel": 2.1342832212667417e-07,
+    "grad_cosine": 0.9999999999999772
+   },
+   "compiled bf16 vs reference fp32": {
+    "states_rel": 0.0015860955463722348,
+    "states_worst_cosine": 0.9999561905860901,
+    "outputs_max_abs": 0.0005458518862724304,
+    "loss_rel": 0.0017610276802196934,
+    "grad_rel": 0.0030532877426594496,
+    "grad_cosine": 0.9999955008512997
+   }
+  },
+  "rand": {
+   "reference bf16 vs fp32": {
+    "states_rel": 0.0059161861427128315,
+    "states_worst_cosine": 0.9999761581420898,
+    "outputs_max_abs": 0.0051215291023254395,
+    "loss_rel": 0.0026578060644429,
+    "grad_rel": 0.00693809287622571,
+    "grad_cosine": 0.9999759312326557
+   },
+   "compiled fp32 vs reference fp32": {
+    "states_rel": 5.924483730268548e-07,
+    "states_worst_cosine": 0.9999997615814209,
+    "outputs_max_abs": 4.172325134277344e-07,
+    "loss_rel": 8.032338441715221e-07,
+    "grad_rel": 8.766238579482888e-07,
+    "grad_cosine": 0.9999999999996532
+   },
+   "compiled bf16 vs reference fp32": {
+    "states_rel": 0.0061445292085409164,
+    "states_worst_cosine": 0.9999763369560242,
+    "outputs_max_abs": 0.0050961971282958984,
+    "loss_rel": 0.0026578060644429,
+    "grad_rel": 0.006928386632353067,
+    "grad_cosine": 0.9999760309145221
+   }
+  }
+ }
+}

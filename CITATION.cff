@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Banking foundation model experiments: an evaluation of EventGPT on MBD-mini"
+message: "If you use this work, please cite it together with the EventGPT paper and the MBD dataset paper."
+type: software
+authors:
+  - family-names: Dais
+    given-names: Dimitris
+version: 0.1.0
+date-released: 2026-12-27
+license: Apache-2.0
+repository-code: "https://github.com/dimitrisdais/banking-foundation-model-experiments"
+references:
+  - type: article
+    title: "EventGPT: Next-Event Pretraining on Banking Customer Histories"
+    authors: [{family-names: Burakov, given-names: Denis}]
+    year: 2026
+    url: "https://arxiv.org/abs/2611.03302"
+  - type: article
+    title: "Multimodal Banking Dataset: Understanding Client Needs through Event Sequences"
+    authors:
+      - {family-names: Mollaev, given-names: Dzhambulat}
+      - {family-names: Kostin, given-names: Alexander}
+      - {family-names: Postnova, given-names: Maria}
+      - {family-names: Karpukhin, given-names: Ivan}
+      - {family-names: Kireev, given-names: Ivan}
+      - {family-names: Gusev, given-names: Gleb}
+      - {family-names: Savchenko, given-names: Andrey}
+    year: 2024
+    url: "https://arxiv.org/abs/2409.17587"

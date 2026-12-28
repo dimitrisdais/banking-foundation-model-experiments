@@ -1,0 +1,40 @@
+{
+ "train": {
+  "rows": 559272,
+  "clients": 79896,
+  "rows_empty_history": 56609,
+  "clients_without_any_trx": 1207,
+  "any4_pos": 6928,
+  "target_1": 3148,
+  "target_2": 259,
+  "target_3": 2443,
+  "target_4": 1457,
+  "count_mean": 15.835030182093865,
+  "count_zero_share": 0.23435108498190504
+ },
+ "val": {
+  "rows": 79896,
+  "clients": 79896,
+  "rows_empty_history": 4595,
+  "clients_without_any_trx": 1207,
+  "any4_pos": 815,
+  "target_1": 274,
+  "target_2": 41,
+  "target_3": 346,
+  "target_4": 191,
+  "count_mean": 16.696968559126866,
+  "count_zero_share": 0.22506758786422348
+ },
+ "test": {
+  "rows": 60984,
+  "clients": 20328,
+  "rows_empty_history": 2068,
+  "clients_without_any_trx": 296
+ },
+ "diag": {
+  "rows": 20328,
+  "clients": 20328,
+  "rows_empty_history": 1137,
+  "clients_without_any_trx": 296
+ }
+}

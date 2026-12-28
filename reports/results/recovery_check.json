@@ -1,0 +1,38 @@
+{
+ "settings": {
+  "kernel": "causal",
+  "micro_tokens": 49152,
+  "compile": true,
+  "why": "1.81 h per full final run against 2.16 h",
+  "source": "reports/speed_bench.json"
+ },
+ "killed_while_running": true,
+ "resumed_from_checkpoint": true,
+ "ap": {
+  "recovery_whole": [
+   0.024450514100931416,
+   0.028501386810954515,
+   0.04606892949001301,
+   0.03524009883108958
+  ],
+  "recovery_whole2": [
+   0.02445453245066798,
+   0.02848960043706693,
+   0.04603204641462674,
+   0.03471407778274622
+  ],
+  "recovery_killed": [
+   0.024450514100931416,
+   0.028522658499303334,
+   0.046031802542607456,
+   0.036751012271426804
+  ]
+ },
+ "max_ap_diff_killed": 0.0015109134403372276,
+ "max_ap_diff_repeat": 0.0005260210483433586,
+ "steps": [
+  4,
+  4,
+  4
+ ]
+}

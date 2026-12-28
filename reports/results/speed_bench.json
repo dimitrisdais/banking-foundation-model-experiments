@@ -1,0 +1,309 @@
+{
+ "started": "2026-12-26T09:53:54",
+ "device": "NVIDIA GB10",
+ "warmup_steps": 40,
+ "measured_steps": 200,
+ "mean_tokens_batches": 1022.9160807291667,
+ "mean_tokens_all_train": 1047.5767122258937,
+ "load_avg_start": [
+  "0.87",
+  "1.14",
+  "1.09"
+ ],
+ "runs": [
+  {
+   "kernel": "masked",
+   "micro_tokens": 49152,
+   "compile": false,
+   "repeat": 0,
+   "rows_per_s": 332.75837331035325,
+   "tokens_per_s": 334379.0365721142,
+   "microbatches_per_step": 1.895,
+   "loader_wait_s": 0.009918212890625,
+   "mean_loss": 0.05435791015625,
+   "startup_overhead_s": 0.9786422252655029,
+   "eval_rows_per_s": 933.9730681641812,
+   "gpu_peak_gb": 2.925317632,
+   "mem_gb": 18.5
+  },
+  {
+   "kernel": "masked",
+   "micro_tokens": 131072,
+   "compile": false,
+   "repeat": 0,
+   "rows_per_s": 318.0808842523361,
+   "tokens_per_s": 319630.0624089904,
+   "microbatches_per_step": 1.0,
+   "loader_wait_s": 0.007253885269165039,
+   "mean_loss": 0.05435791015625,
+   "startup_overhead_s": 1.0666890144348145,
+   "eval_rows_per_s": 937.8371033644229,
+   "gpu_peak_gb": 7.036830208,
+   "mem_gb": 19.5
+  },
+  {
+   "kernel": "causal",
+   "micro_tokens": 49152,
+   "compile": false,
+   "repeat": 0,
+   "rows_per_s": 340.84268329732174,
+   "tokens_per_s": 342502.7203066529,
+   "microbatches_per_step": 1.895,
+   "loader_wait_s": 0.011030197143554688,
+   "mean_loss": 0.0543603515625,
+   "startup_overhead_s": 0.8060249328613285,
+   "eval_rows_per_s": 938.7560095879792,
+   "gpu_peak_gb": 2.874941952,
+   "mem_gb": 14.1
+  },
+  {
+   "kernel": "causal",
+   "micro_tokens": 131072,
+   "compile": false,
+   "repeat": 0,
+   "rows_per_s": 320.95254166935786,
+   "tokens_per_s": 322515.70591937425,
+   "microbatches_per_step": 1.0,
+   "loader_wait_s": 0.010990381240844727,
+   "mean_loss": 0.0543603515625,
+   "startup_overhead_s": 1.0411467075347893,
+   "eval_rows_per_s": 946.8627863250213,
+   "gpu_peak_gb": 6.98522112,
+   "mem_gb": 19.3
+  },
+  {
+   "kernel": "causal",
+   "micro_tokens": 131072,
+   "compile": false,
+   "repeat": 1,
+   "rows_per_s": 320.3477877802232,
+   "tokens_per_s": 321908.0066425675,
+   "microbatches_per_step": 1.0,
+   "loader_wait_s": 0.011193513870239258,
+   "mean_loss": 0.05435791015625,
+   "startup_overhead_s": 1.0345107555389408,
+   "eval_rows_per_s": 951.0985352777928,
+   "gpu_peak_gb": 6.98522112,
+   "mem_gb": 19.3
+  },
+  {
+   "kernel": "causal",
+   "micro_tokens": 49152,
+   "compile": false,
+   "repeat": 1,
+   "rows_per_s": 342.243645238542,
+   "tokens_per_s": 343910.50547977764,
+   "microbatches_per_step": 1.895,
+   "loader_wait_s": 0.009554147720336914,
+   "mean_loss": 0.05435791015625,
+   "startup_overhead_s": 0.9191754341125495,
+   "eval_rows_per_s": 944.5046883467401,
+   "gpu_peak_gb": 2.877581312,
+   "mem_gb": 14.2
+  },
+  {
+   "kernel": "masked",
+   "micro_tokens": 131072,
+   "compile": false,
+   "repeat": 1,
+   "rows_per_s": 315.2566779374442,
+   "tokens_per_s": 316792.10110613937,
+   "microbatches_per_step": 1.0,
+   "loader_wait_s": 0.011638402938842773,
+   "mean_loss": 0.05435791015625,
+   "startup_overhead_s": 1.0971494197845466,
+   "eval_rows_per_s": 943.3841295221563,
+   "gpu_peak_gb": 7.03528192,
+   "mem_gb": 19.5
+  },
+  {
+   "kernel": "masked",
+   "micro_tokens": 49152,
+   "compile": false,
+   "repeat": 1,
+   "rows_per_s": 328.81348736283974,
+   "tokens_per_s": 330414.9374890652,
+   "microbatches_per_step": 1.895,
+   "loader_wait_s": 0.01169276237487793,
+   "mean_loss": 0.05435791015625,
+   "startup_overhead_s": 0.844379186630249,
+   "eval_rows_per_s": 930.6124396048511,
+   "gpu_peak_gb": 2.923134464,
+   "mem_gb": 18.7
+  },
+  {
+   "kernel": "causal",
+   "micro_tokens": 49152,
+   "compile": true,
+   "repeat": 0,
+   "rows_per_s": 403.3635626963982,
+   "tokens_per_s": 405328.10081062134,
+   "microbatches_per_step": 1.895,
+   "loader_wait_s": 0.010847806930541992,
+   "mean_loss": 0.05435791015625,
+   "startup_overhead_s": 44.06874632835388,
+   "eval_rows_per_s": 1057.2887198570722,
+   "gpu_peak_gb": 2.92570112,
+   "mem_gb": 15.7
+  },
+  {
+   "kernel": "causal",
+   "micro_tokens": 49152,
+   "compile": true,
+   "repeat": 1,
+   "rows_per_s": 399.10789163650753,
+   "tokens_per_s": 401051.7029702975,
+   "microbatches_per_step": 1.895,
+   "loader_wait_s": 0.013663053512573242,
+   "mean_loss": 0.0543603515625,
+   "startup_overhead_s": 0.7354827404022224,
+   "eval_rows_per_s": 1060.5252025888694,
+   "gpu_peak_gb": 2.926839808,
+   "mem_gb": 15.7
+  }
+ ],
+ "equivalence": {
+  "rule": "fp32: states < 1e-4, loss < 1e-5, gradients < 1e-3 (relative). bf16: error against fp32 at most 1.5 times the reference's own bf16 error (+1e-6). Worst of 2 tasks x 3 length groups per initialisation.",
+  "worst": {
+   "pre": {
+    "reference bf16 vs fp32": {
+     "states_rel": 0.0015916096745058894,
+     "states_worst_cosine": 0.9999570846557617,
+     "outputs_max_abs": 0.0005815252661705017,
+     "loss_rel": 0.0017610276802196934,
+     "grad_rel": 0.0030703272204846144,
+     "grad_cosine": 0.999995701073952
+    },
+    "('masked', 131072) fp32 vs reference fp32": {
+     "states_rel": 5.254643838270567e-06,
+     "states_worst_cosine": 0.9999997615814209,
+     "outputs_max_abs": 3.3527612686157227e-06,
+     "loss_rel": 1.7748589855519633e-07,
+     "grad_rel": 4.4482044359028805e-06,
+     "grad_cosine": 0.9999999999901298
+    },
+    "('masked', 131072) bf16 vs reference fp32": {
+     "states_rel": 0.0015931053785607219,
+     "states_worst_cosine": 0.999966561794281,
+     "outputs_max_abs": 0.0005815252661705017,
+     "loss_rel": 0.0017610276802196934,
+     "grad_rel": 0.0030703272204846144,
+     "grad_cosine": 0.999995701073952
+    },
+    "('causal', 49152) fp32 vs reference fp32": {
+     "states_rel": 1.5901808581020305e-07,
+     "states_worst_cosine": 0.9999997615814209,
+     "outputs_max_abs": 5.21540641784668e-08,
+     "loss_rel": 0.0,
+     "grad_rel": 2.436232762192958e-07,
+     "grad_cosine": 0.9999999999999738
+    },
+    "('causal', 49152) bf16 vs reference fp32": {
+     "states_rel": 0.0015860955463722348,
+     "states_worst_cosine": 0.9999561905860901,
+     "outputs_max_abs": 0.0005677565932273865,
+     "loss_rel": 0.0017610276802196934,
+     "grad_rel": 0.0030533394310623407,
+     "grad_cosine": 0.9999955006906348
+    },
+    "('causal', 131072) fp32 vs reference fp32": {
+     "states_rel": 5.256197709968546e-06,
+     "states_worst_cosine": 0.9999997615814209,
+     "outputs_max_abs": 3.330409526824951e-06,
+     "loss_rel": 2.789064120153085e-07,
+     "grad_rel": 4.447586889000377e-06,
+     "grad_cosine": 0.9999999999901329
+    },
+    "('causal', 131072) bf16 vs reference fp32": {
+     "states_rel": 0.001602151314727962,
+     "states_worst_cosine": 0.9999474883079529,
+     "outputs_max_abs": 0.000620327889919281,
+     "loss_rel": 0.0017610276802196934,
+     "grad_rel": 0.0030533394310623407,
+     "grad_cosine": 0.9999955006906348
+    }
+   },
+   "rand": {
+    "reference bf16 vs fp32": {
+     "states_rel": 0.0059161861427128315,
+     "states_worst_cosine": 0.9999761581420898,
+     "outputs_max_abs": 0.0051215291023254395,
+     "loss_rel": 0.0026578060644429,
+     "grad_rel": 0.00693809287622571,
+     "grad_cosine": 0.9999759312326557
+    },
+    "('masked', 131072) fp32 vs reference fp32": {
+     "states_rel": 2.002112751142704e-07,
+     "states_worst_cosine": 0.9999997615814209,
+     "outputs_max_abs": 2.980232238769531e-07,
+     "loss_rel": 6.77312131958465e-08,
+     "grad_rel": 1.2433779374987353e-06,
+     "grad_cosine": 0.9999999999992271
+    },
+    "('masked', 131072) bf16 vs reference fp32": {
+     "states_rel": 0.0059161861427128315,
+     "states_worst_cosine": 0.9999756813049316,
+     "outputs_max_abs": 0.0051215291023254395,
+     "loss_rel": 0.0026578060644429,
+     "grad_rel": 0.00693809287622571,
+     "grad_cosine": 0.9999759312326557
+    },
+    "('causal', 49152) fp32 vs reference fp32": {
+     "states_rel": 6.089539397180488e-07,
+     "states_worst_cosine": 0.9999997615814209,
+     "outputs_max_abs": 3.2782554626464844e-07,
+     "loss_rel": 4.3251053147697343e-07,
+     "grad_rel": 8.414709213866445e-07,
+     "grad_cosine": 0.9999999999996644
+    },
+    "('causal', 49152) bf16 vs reference fp32": {
+     "states_rel": 0.0061445292085409164,
+     "states_worst_cosine": 0.9999763369560242,
+     "outputs_max_abs": 0.0050961971282958984,
+     "loss_rel": 0.0026578060644429,
+     "grad_rel": 0.006895827129483223,
+     "grad_cosine": 0.9999762565790851
+    },
+    "('causal', 131072) fp32 vs reference fp32": {
+     "states_rel": 6.089539397180488e-07,
+     "states_worst_cosine": 0.9999997615814209,
+     "outputs_max_abs": 2.682209014892578e-07,
+     "loss_rel": 4.3251053147697343e-07,
+     "grad_rel": 1.2771404271916253e-06,
+     "grad_cosine": 0.9999999999991848
+    },
+    "('causal', 131072) bf16 vs reference fp32": {
+     "states_rel": 0.0061445292085409164,
+     "states_worst_cosine": 0.9999760389328003,
+     "outputs_max_abs": 0.005693018436431885,
+     "loss_rel": 0.0026578060644429,
+     "grad_rel": 0.006902179215103388,
+     "grad_cosine": 0.9999761861740197
+    }
+   }
+  },
+  "passed": {
+   "('masked', 131072)": true,
+   "('causal', 49152)": true,
+   "('causal', 131072)": true
+  }
+ },
+ "final_run_hours": {
+  "('masked', 49152, False)": 2.1645111683038394,
+  "('masked', 131072, False)": 2.2457805515674814,
+  "('causal', 49152, False)": 2.1024966195440253,
+  "('causal', 131072, False)": 2.2189053981246283,
+  "('causal', 49152, True)": 1.8064761923537151
+ },
+ "selected": {
+  "kernel": "causal",
+  "micro_tokens": 49152,
+  "compile": true
+ },
+ "load_avg_end": [
+  "1.02",
+  "1.06",
+  "1.07"
+ ],
+ "ended": "2026-12-26T10:06:01"
+}
